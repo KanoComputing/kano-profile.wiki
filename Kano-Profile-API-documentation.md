@@ -119,6 +119,23 @@ python: `kano.profile.apps` `get_app_data_dir(app_name)`
 
 get the full-path of data folder of app. Not used at the moment, data is stored in ...-content folders
 
+### get_email
+
+cli: `get_email`
+
+python: `kano.profile.profile` `load_profile()['email']`
+
+Returns the user's kano-world registered email address.
+
+Cli: 
+
+ - if email found: prints it and exits 0
+ - if email not found: prints error message and exits 1 
+ 
+Python:
+
+You should check if `email` in profile or put it in a try-except block.
+ 
 
 ## kano-sync
 
