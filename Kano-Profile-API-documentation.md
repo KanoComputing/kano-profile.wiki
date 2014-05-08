@@ -134,7 +134,7 @@ Cli:
  
 Python:
 
-You should check if `email` in profile or put it in a try-except block.
+You should check `if 'email' in profile` or put it in a try-except block.
  
 
 ## kano-sync
