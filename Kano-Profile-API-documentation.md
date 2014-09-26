@@ -1,5 +1,7 @@
 # Kano-Profile API documentation
 
+## kano-profile-cli
+
 To communicate with kano-profile you can use a command line tool: `kano-profile-cli` or direct Python import if you are in Python. The Python import is recommended as it's faster.
 
 ### load_profile
