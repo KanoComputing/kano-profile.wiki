@@ -89,6 +89,7 @@ __Level 8__: 2200
 
 ## XP
 
+XP calculation can be found [here](https://github.com/KanoComputing/kano-profile/blob/master/kano_profile/badges.py#L21)
 #### make-snake
 ##### Levels
 level 1: 5  
@@ -101,108 +102,98 @@ level 7: 55
 level 8: 70  
 level 9: 90  
 ##### Multipliers
+highest score: 0.01  
+longest snake: 0.1  
+total length: 0.02  
+total number of apples: 0.01  
+total score: 0.0001  
 ##### Example
-    "multipliers": {
-      "highest_score": 0.01,
-      "longest_snake": 0.1,
-      "total_length": 0.02,
-      "total_number_of_apples": 0.01,
-      "total_score": 0.0001
-    }
-  },
+level: 5 (5 + 5 + 10 + 10 = 30)  
+highest score: 30 (30 * 0.01 = 0.3)  
+longest snake: 15 (15 * 0.1 = 1.5)   
+total length: 200 (200 * 0.02 = 4)  
+total number of apples: 17 (17 * 0.01 = 0.17)  
+total score: 380 (380 * 0.0001 = 0.038)  
+**total** = int(30 + 0.3 + 1.5 + 4 + 0.17 + 0.038) = int(36.008) = **36**   
+
 #### make-pong
-  "make-pong": {
-    "level": {
-      "1": 5,
-      "2": 5,
-      "3": 7,
-      "4": 7,
-      "5": 10,
-      "6": 10,
-      "7": 20,
-      "8": 20,
-      "9": 35,
-      "10": 35,
-      "11": 55,
-      "12": 55,
-      "13": 75,
-      "14": 75,
-      "15": 86
-    },
-    "multipliers": {
-      "shared": 1
-    }
-  },
+##### Levels
+level 1: 5  
+level 2: 5  
+level 3: 7  
+level 4: 7  
+level 5: 10  
+level 6: 10  
+level 7: 20  
+level 8: 20  
+level 9: 35  
+level 10: 35   
+level 11: 55  
+level 12: 55  
+level 13: 75  
+level 14: 75  
+level 15: 86    
+##### Multipliers
+shared: 1  
+
 #### kano-draw
-  "kano-draw": {
-    "level": {
-      "1": 5,
-      "2": 5,
-      "3": 7,
-      "4": 7,
-      "5": 10,
-      "6": 10,
-      "7": 20,
-      "8": 20,
-      "9": 35,
-      "10": 35,
-      "11": 55,
-      "12": 55,
-      "13": 75,
-      "14": 75,
-      "15": 86
-    },
-    "multipliers": {
-      "shared": 1
-    }
-  },
+##### Levels
+level 1: 5  
+level 2: 5  
+level 3: 7  
+level 4: 7  
+level 5: 10  
+level 6: 10  
+level 7: 20  
+level 8: 20  
+level 9: 35  
+level 10: 35   
+level 11: 55  
+level 12: 55  
+level 13: 75  
+level 14: 75  
+level 15: 86    
+##### Multipliers
+shared: 1  
+
 #### terminal-quest
-  "linux-story": {
-    "level": {
-      "1": 5,
-      "2": 5,
-      "3": 7,
-      "4": 7,
-      "5": 10,
-      "6": 10,
-      "7": 20,
-      "8": 20,
-      "9": 25,
-      "10": 25,
-      "11": 30,
-      "12": 30,
-      "13": 35,
-      "14": 35,
-      "15": 40,
-      "16": 40
-    }
-  },
+##### Levels
+level 1: 5  
+level 2: 5  
+level 3: 7  
+level 4: 7  
+level 5: 10  
+level 6: 10  
+level 7: 20  
+level 8: 20  
+level 9: 25  
+level 10: 25   
+level 11: 30  
+level 12: 30  
+level 13: 35  
+level 14: 35  
+level 15: 40   
+level 16: 40   
+
 #### make-minecraft
-  "make-minecraft": {
-    "level": {
-      "1": 5,
-      "2": 7,
-      "3": 10,
-      "4": 10,
-      "5": 20,
-      "6": 20,
-      "7": 35,
-      "8": 35,
-      "9": 55,
-      "10": 55,
-      "11": 75,
-      "12": 80,
-      "13": 93
-    },
-    "multipliers": {
-      "shared": 1
-    }
-  },
+##### Levels
+level 1: 5  
+level 2: 7  
+level 3: 10  
+level 4: 10  
+level 5: 20  
+level 6: 20  
+level 7: 35  
+level 8: 35  
+level 9: 55  
+level 10: 55   
+level 11: 75   
+level 12: 80  
+level 13: 93     
+##### Multipliers
+shared: 1  
+
 #### kano-settings
-  "kano-settings": {
-    "multipliers": {
-      "completed": 1
-    }
-  }
-}
+##### Multipliers
+completed: 1   
 ***
