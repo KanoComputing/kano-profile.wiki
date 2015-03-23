@@ -108,13 +108,13 @@ total length: 0.02
 total number of apples: 0.01  
 total score: 0.0001  
 ##### Example
-level: 5 (5 + 5 + 10 + 10 = 30)  
+level: 5 (5 + 5 + 10 + 10 + 20 = 50)  
 highest score: 30 (30 * 0.01 = 0.3)  
 longest snake: 15 (15 * 0.1 = 1.5)   
 total length: 200 (200 * 0.02 = 4)  
 total number of apples: 17 (17 * 0.01 = 0.17)  
 total score: 380 (380 * 0.0001 = 0.038)  
-**total** = int(30 + 0.3 + 1.5 + 4 + 0.17 + 0.038) = int(36.008) = **36**   
+**total** = int(50 + 0.3 + 1.5 + 4 + 0.17 + 0.038) = int(56.008) = **56**   
 
 #### make-pong
 ##### Levels
