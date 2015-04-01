@@ -7,7 +7,7 @@ This file contains 4 main classes, namely:
 * `AvatarConfParser`
 * `AvatarCreator`
 
-Of these the two first ones are used internally by the logic and only their public methods should be used. The `AvatarConfParser` class should only be used to parse an avatar configuration file.
+Of these, the first two are used internally by the logic and only their public methods should be used. The `AvatarConfParser` class should only be used to parse an avatar configuration file.
 
 `AvatarCreator` inherits from `AvatarConfParser` and is the one to be used to create Avatar images.
 
@@ -25,7 +25,7 @@ ac.create_avatar(save_to='new_avatar.png', circ_assets=True)
 ```
 
 # Configuration file
-The logic for kano-avatar is very flexible in terms of adding new characters and items. It adheres to the YAML format. An example of the file is displayed below:
+The logic for kano-avatar is very flexible in terms of adding new characters, items and item categories. It adheres to the YAML format. An example of the file is displayed below:
 ```yaml
 categories:
     - cat_name: Hats
@@ -124,3 +124,5 @@ For the items, the `position_x` and `position_y` specify the offset of the top l
 For the character, the `crop_x` and `crop_y` specify the offset of the top left corner part of the image that will be used for the circular asset.
 
 The `preview_img`should point to an image that will be used in the GUI to represent the character/category/item.
+
+Please note that the category names are case sensitive
