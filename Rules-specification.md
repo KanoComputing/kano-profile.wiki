@@ -57,6 +57,9 @@ __25 challenges__: [-] [num challenges >= 25]
 __50 challenges__: [-] [num challenges >= 50]  
 
 #### Online
+__Sharing_Apprentice__: [-] [num shares >= 1]
+__Sharing_Master__: [-] [num shares >= 5]
+__Sharing_Sensei__: [-] [num shares >= 10]
 __Community champion__: [-] [num shares >= 5] **IN USE?**  
 __Staff pick__: [-] [online_staff_picks >= 1] **IN USE?**    
 __Talent tracker__: [-] [online_you_follow >= 10] **IN USE?**    
