@@ -60,7 +60,7 @@ __50 challenges__: [-] [num challenges >= 50]
 __Sharing Apprentice__: [-] [num shares >= 1]   
 __Sharing Master__: [-] [num shares >= 5]    
 __Sharing Sensei__: [-] [num shares >= 10]   
-__Mixtape Master__: [make-music] [num shares >= 1]
+__Mixtape Master__: [make-music] [num shares >= 1]   
 __Community champion__: [-] [num shares >= 5] **IN USE?**  
 __Staff pick__: [-] [online_staff_picks >= 1] **IN USE?**    
 __Talent tracker__: [-] [online_you_follow >= 10] **IN USE?**    
@@ -136,7 +136,7 @@ level 11: 55
 level 12: 55  
 level 13: 55  
 level 14: 75  
-level 15: 75
+level 15: 75  
 level 16: 86  
 ##### Multipliers
 shared: 1  
