@@ -202,3 +202,8 @@ shared: 1
 ##### Multipliers
 completed: 1   
 ***
+
+#### kano-updater
+##### Multipliers
+updated: 20
+***
