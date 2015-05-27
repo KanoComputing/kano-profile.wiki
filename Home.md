@@ -1,6 +1,6 @@
 Welcome to the kano-profile wiki!
 
-* [Introduction]()
+* [Introduction](https://github.com/KanoComputing/kano-profile/wiki/Introduction)
 * [Development]()
 * [Collaboration](https://github.com/KanoComputing/kano-profile/wiki/Collaboration)
 
