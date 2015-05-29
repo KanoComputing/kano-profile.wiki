@@ -6,3 +6,5 @@
 
 # How Kano Profile works
 Kano profile is a collection of tools and packages each dealing with a dedicated feature. A good way to understand how the various functions work would be to study the tools that are located in the [bin folder](https://github.com/KanoComputing/kano-profile/tree/master/bin).
+
+For a more detailed breakdown of the modules contained in this repository, please read the [development wiki page](https://github.com/KanoComputing/kano-profile/wiki/Development)
