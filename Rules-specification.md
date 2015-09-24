@@ -38,6 +38,8 @@ __Appetite for apples__: [make-snake] [num apples >= 100]
 
 __Folderton hero__: [terminal-quest] [level >= 14]
 
+__Lightshow Legend__: [make-light] [level >=8]
+
 #### General
 __Computer commander__: level 1  
 __Minecraft master__: [make-minecraft] [level == MAX]  
